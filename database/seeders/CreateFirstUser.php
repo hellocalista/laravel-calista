@@ -18,6 +18,7 @@ class CreateFirstUser extends Seeder
             'name' => 'Kawaiii',
             'email' => 'kawai@gmail.com',
             'password' => Hash::make('kawai'),
+            'role' => 'Super Admin',
         ]);
     }
 }
